@@ -1,4 +1,4 @@
-Welcome to the TFT_ILI9163C wiki!
+**Introducing TFT_ILI9163C**<br>
 The ILI9163C chip it's an useful chip, it has a max resolution of 132x162 and 262.000 colors, it has been developed for toys, cellular phones and so on. It has internal frame buffer so your processor doesn't need to use RAM for it.
 Many chinese vendor sell it with a TFT of 128x128 and internal regulator for very cheap and together it's 2 wire SPI (plus a RS line) it's really useful for small projects!<br>
 When I got the first display years ago they selled as PCAxxx compatible but this was true only for pins since ILI chip needs completely different library, at the time someone driving it with ST7735 library but even this is wrong!<br>
