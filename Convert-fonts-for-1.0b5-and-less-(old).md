@@ -1,5 +1,5 @@
 To fit all possible solutions I've changed a bit the font scheme and now it can be used in all future libraries in my github that uses GPO font rendering, together new Icon scheme, so this wiki page as been updated here:<br>
-https://github.com/sumotoy/TFT_ILI9163C/wiki/Create-a-custom-Font-%28definitive%29
+https://github.com/sumotoy/TFT_ILI9163C/wiki/Create-a-custom-Font-for-Release-1.0
 <br>
 ***
 
