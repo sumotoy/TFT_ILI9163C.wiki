@@ -1,3 +1,8 @@
+To fit all possible solutions I've changed a bit the font scheme and now it can be used in all future libraries in my github that uses GPO font rendering, together new Icon scheme, so this wiki page as been updated here:<br>
+https://github.com/sumotoy/TFT_ILI9163C/wiki/Create-a-custom-Font-%28definitive%29
+<br>
+***
+
 From version **1.0p4** the library use a brand new font rendering engine highly optimized for rendering any type of font but for use within library you need to convert first!<br>
 Conversion use **lcd-image-converter** from **Riuson** (thanks a lot man, wonderful work) that have binaries for WIN only. For other OS its needed to build from source codes.<br>
 ATTENTION! Fonts are copyrighted! Remember to use FREE-LICENSED fonts and do not convert Adobe or whatever that's copyrighted!<br>
