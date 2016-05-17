@@ -11,6 +11,9 @@ I have collected the following displays:
 *  - 1.44' BLUE PCB
 *  - 1.44' RED PCB V2.1
 
+**Caution! Some fakes found**<br>
+It's crazy but true! I got a couple of supercheap display (around 1 dollar) that are 99% clone of the ILI9163C, this chip it's builded in the flexy-pcb of the display itself so it's almost impossible identify it but it respond correctly to almost all commands (apart some init one that seems ignored). Apart that it looks functional and it simply works but partial mode is not useable<br>
+
 **Limitations (caused by Hardware and Bugs of the ILI9163C)**<br>
 
 This chip has been designed for battery operation, it has sleep and idle commands, but display backlight has to be controlled externally, when sleep or idle the display backlight will be completely white so you need to turn off the backlight or it will consume a lot.
