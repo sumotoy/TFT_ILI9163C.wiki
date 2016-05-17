@@ -3,7 +3,7 @@ Version **1.0p7** use an updated font scheme that will be interchageable with al
 Conversion use **lcd-image-converter** from **Riuson** (thanks a lot man, wonderful work) that have binaries for WIN only. For other OS its needed to build from source codes.Download the last beta here: http://www.riuson.com/lcd-image-converter/download<br>
 lcd-image-converter it's a windows application but there's sources so you can compile for UNIX or OSX by using GD.<br>
 Then you need a special file I provide in the _library utility folder_, **sumotoy_font_2.2.tmpl** , put inside the lcd-image-converter folder.<br>
-Last version beta of lcd-image-converter can import/export presets, i provided a preset inside _utility folder called **sumotoy_font.xml**, you can try import it (options->Conversion... the press Import button) but you still need to select Templates tab and select **sumotoy_font_2.2.tmpl** (and **sumotoy_icon_1.2.tmpl** for future use) in the Font: path, then saveAs preset so it's always available! This should set all the correct settings so you can avoid a lot of passages!<br>
+Last version beta of lcd-image-converter can import/export presets, i provided a preset inside _utility folder called **sumotoy_font.xml**, you can try import it (options->Conversion... the press Import button) but you still need to select Templates tab and select **sumotoy_font_2.2.tmpl** (and **sumotoy_icon_1.2.tmpl** for future use) in the Font: path (and in the Image: path for the sumotoy_icon_1.2.tmpl), then saveAs preset so it's always available! This should set all the correct settings so you can avoid a lot of passages!<br>
 
 ![screen 1](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/0.jpg)
 
