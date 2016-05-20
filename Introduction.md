@@ -53,3 +53,8 @@ Logic Levels are 3V3!<br>
 <br><br>Uncomment: <b>TFT_ILI9163C_RED_PCB_YPIN.h</b> inside _settings/TFT_ILI9163C_settings.h for use this display<br>
 ***
 
+**Multiple Instances Mode:**
+From version 1.0p7 this library support multiple instances.
+See here:
+https://github.com/sumotoy/TFT_ILI9163C/wiki/Two-or-more-display-in-the-same-time
+
