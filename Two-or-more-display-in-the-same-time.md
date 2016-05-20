@@ -1,5 +1,5 @@
-**Version 1.0p7** introduces instances so it's possible use 2 or more display by just adding one processor pin.
-You should share any pin except _CS that should have a 10K resistor for pullup_ line, connected between 3V3 and CS pin.
+**Version 1.0p7** introduces multiple instances so it's possible use 2 or more display by just adding one cpu pin.
+You should share any pin except _CS that should have a 10K resistor for pullup_ line, connected between 3V3 and CS pin, this ensure that each display will init correct without interferences.<br>
 You can use different display type in the same time!<br>
 To proceed, library has a setting inside _settings/TFT_ILI9163C_settings.h.
 You should comment out:<br><code>#define TFT_ILI9163C_INSTANCES</code>.<br>
