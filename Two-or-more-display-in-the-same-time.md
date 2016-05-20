@@ -1,16 +1,16 @@
 **Version 1.0p7** introduces instances so it's possible use 2 or more display by just adding one processor pin.
 You should share any pin except _CS that should have a 10K resistor for pullup_ line, connected between 3V3 and CS pin.
-You can use different display's!
+You can use different display type in the same time!<br>
 To proceed, library has a setting inside _settings/TFT_ILI9163C_settings.h.
-You should de-comment #define TFT_ILI9163C_INSTANCES.
-In this way the library will not load display files but enable internal settings so the library instance changed into:
-TFT_ILI9163C(display type, cs pin, dc pin, reset pin), where:
+You should comment out:<br><code>#define TFT_ILI9163C_INSTANCES</code>.<br>
+In this way the library will not load single display files but load TFT_ILI9163C_ALL.h that contain multiple settings in the same time so the library instance changed into:<br>
+<code>TFT_ILI9163C(display type, cs pin, dc pin, reset pin)</code>, where:
 * **Display Type:** _REDPCB_NEW_(yellow pin, red pcb), _REDPCB_OLD_(black pin, red pcb, _BLACKPCB_OLD_
 * **CS pin:** should be unique to each display
 * **DC pin:** should be shared with all display
 * **Reset pin:** Normally not needed, you can avoid it but pullup reset pin on display at 3v3 with 10K resistor
 
-An example with 2 display (different):
+An example with 2 display (different types):
 
 ```
 #include <SPI.h>
