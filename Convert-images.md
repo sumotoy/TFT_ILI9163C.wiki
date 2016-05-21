@@ -27,9 +27,9 @@ void loop()
 ```
 Can be simplier?
 Inside machine.c there's all the data needed. Now question, how to create myImage.c file?
-You need **LCD Image Converter** (last beta) http://www.riuson.com/lcd-image-converter/download , my **sumotoy_picture_1.3.tmpl**, his counterpart for fonts named **sumotoy_font_2.3.tmpl** and an image.
+You need **LCD Image Converter** (last beta) http://www.riuson.com/lcd-image-converter/download , my **sumotoy_picture_1.3.tmpl**, his counterpart for fonts named **sumotoy_font_2.3.tmpl**, the icon template **sumotoy_icon_1.3.tmpl** and an image.
 
-1. Drop **sumotoy_picture_1.3.tmpl** and **sumotoy_font_2.3.tmpl** inside LCD Image Converter folder and launch application.
+1. Drop **sumotoy_picture_1.3.tmpl**, **sumotoy_icon_1.3.tmpl** and **sumotoy_font_2.3.tmpl** inside LCD Image Converter folder and launch application.
 2. Create an image in LCD Image Converter (**file->new image**). At the prompt insert a legal name (no spaces or weird chars).
 3. You should have a bogus image. Import your image with **Image->Import...** Remember to choose images not bigger than your display! Also, images uses a lot of space, prefere small one for experiments.
 4. Now your image fill the screen. Go to **Options->Conversion**, on top right press **Import** button and load my preset called **sumotoy_Image.xml**, this should set everything for conversion but check if template it's loaded correctly. Press **Templates** tab and be sure image template is set to __sumotoy_picture_1.3.tmpl__ and font template to __sumotoy_font_2.3.tmpl__, if not, please correct this and save again the preset with Save As.. button!
