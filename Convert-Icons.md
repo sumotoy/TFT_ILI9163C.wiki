@@ -1,7 +1,7 @@
 From version 1.0p7 you can use Icon and Image support!<br>
 **IMPORTANT**: If you see this the icon/image are currently updating so please wait tomorrow when this disappear<br>
-Images are packed in a file so you can fast load inside your project without going crazy with parameters.<br>
-Images are converted by LCD Image Converter to 16 bit compatible with library<br>
+Icons are packed in a file so you can fast load inside your project without going crazy with parameters, are similar to Images but are smaller, b&w and packed in series of bytes so they use much less space<br>
+Icons are converted by LCD Image Converter b&w series of bytes compatible with library<br>
 An example? 
 ```
 #include <SPI.h>
