@@ -1,3 +1,4 @@
+drawIcon command will be used in all future versions of my display libraries and icon.c can be interchanged between libraries!<br><br>
 Icons are like Images but B&W and packed in series of bytes, in future I will add the compression as well (there's an option in converter and library ident the flag but still not able to decompress).<br>
 To convert an image in Icon, here's the right page:<br>
 https://github.com/sumotoy/TFT_ILI9163C/wiki/Convert-Icons
