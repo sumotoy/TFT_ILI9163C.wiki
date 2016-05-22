@@ -3,7 +3,7 @@ Remember to use FREE-LICENSED fonts and do not convert Adobe or whatever that's 
 
 ***
 
-Version **1.0p7** use an updated font scheme that will be interchageable with all my library so please read this for any future font conversion!<br>
+Version **1.0p7** use an updated font scheme that will be interchageable with all my library so please read this for any future font conversion!<br><br>
 Conversion use **lcd-image-converter** from **Riuson** (thanks a lot man, wonderful work) that have binaries for WIN only. For other OS its needed to build from source code by using GD.<br>
 Download the last beta here: http://www.riuson.com/lcd-image-converter/download<br>
 
