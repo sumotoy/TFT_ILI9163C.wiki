@@ -25,17 +25,46 @@ void loop()
 
 }
 ```
-Can be simplier?
-Inside machine.c there's all the data needed. Now question, how to create myImage.c file?
-You need **LCD Image Converter** (last beta) http://www.riuson.com/lcd-image-converter/download , my **sumotoy_picture_1.3.tmpl**, his counterpart for fonts named **sumotoy_font_2.3.tmpl**, the icon template **sumotoy_icon_1.3.tmpl** and an image.
+You want to convert this image:<br>
+![demo](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/machinex.jpg)<br>
+1) Launch LCD Image Converter<br>
+![step 1](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/comm_prog1.jpg)<br>
 
-1. Drop **sumotoy_picture_1.3.tmpl**, **sumotoy_icon_1.3.tmpl** and **sumotoy_font_2.3.tmpl** inside LCD Image Converter folder and launch application.
-2. Create an image in LCD Image Converter (**file->new image**). At the prompt insert a legal name (no spaces or weird chars).
-3. You should have a bogus image. Import your image with **Image->Import...** Remember to choose images not bigger than your display! Also, images uses a lot of space, prefere small one for experiments.
-4. Now your image fill the screen. Go to **Options->Conversion**, on top right press **Import** button and load my preset called **sumotoy_Image.xml**, this should set everything for conversion but check if template it's loaded correctly. Press **Templates** tab and be sure image template is set to __sumotoy_picture_1.3.tmpl__ and font template to __sumotoy_font_2.3.tmpl__, if not, please correct this and save again the preset with Save As.. button!
-5. With 'Show Preview' button you can have an idea of what you get. Now press **OK** button, at prompt to save changes choose 'ok'.
-6. Now you are back to main screen, you only need to save your c file. To do this, choose **File->Convert...** and save your file.
-7. Now put the file in _images folder.
+2) Press'New Image' and give a legal name (no spaces or weird char or starting with numbers)<br>
+![step 2](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/img_icn_prog2.jpg)<br>
+
+You get a screen like that (it uses a bogus image)<br>
+![bogus](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/icn_img_prog3.jpg)<br>
+
+3) Select an image from your HD (take care of the size! You must resize before at dimensions that fit's in the screen!)<br>
+![step 3](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/img_icn_prog4.jpg)<br>
+
+You should have something similar....<br>
+![the res](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/img_prog5.jpg)<br>
+
+4) Now go to 'Options-->Conversion...'<br>
+![step 4](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/icn_prog6.jpg)<br>
+
+5) Now the 'Conversion Window' let you choose what to do. For convenience it's time to import my **sumotoy_image.xml** preset, then select it. This should set everithing like the following images but not the path of the conversion template that we do at last, follow me, it's easy!<br>
+![option 1](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/img_option1.jpg)<br>
+![option 2](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/img_option2.jpg)<br>
+![option 3](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/img_option3.jpg)<br>
+![option 4](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/img_option4.jpg)<br>
+![option 5](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/img_option5.jpg)<br>
+
+Here we choose templates. I provided 3 different templates for Fonts,Icons and Images. The Font one remain common to all presets but the image one has to be changed.<br>
+In brief, drag the 3 templates (sumotoy_icon_1.3.tmpl,sumotoy_font_2.3.tmpl,sumotoy_picture_1.3.tmpl) inside your LCD Image converter folder and choose templates as image:<br>
+![option 6](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/img_option6.jpg)
+<br>You hould press the 'Save As' button on top and save. This ensure the correct path of templates has been stored together all parameters. In future you should only change preset!<br>
+Now press 'OK' if you get a save prompt, do it.<br>
+![option 7](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/img_option7.jpg)<br>
+
+6) Now you just need to convert your image. This is very simple, choose 'File-->Convert..' al follow and save your converted image in desktop or directly in the TFT_ILI9163C/_images folder.<br>
+![step 6](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/img_prog7.jpg)<br>
+
+
+
+Can be simplier?
 
 **How to load a user images on a sketch?**
 You just create an image called myImage.c in _image folder? Ok, just need to include in your sketch then use this command:<br>
