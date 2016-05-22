@@ -1,8 +1,4 @@
-***
 
-**IMPORTANT**: If you see this the icon/image are currently updating so please wait tomorrow when this disappear<br>
-
-***
 Icons are packed in a file so you can fast load inside your project without going crazy with parameters, are similar to Images but are smaller, b&w and packed in series of bytes so they use much less space<br>
 Icons are converted by LCD Image Converter b&w series of bytes compatible with library<br><br>
 Conversion use **lcd-image-converter** from **Riuson** (thanks a lot man, wonderful work) that have binaries for WIN only. For other OS its needed to build from source code by using GD.<br>
