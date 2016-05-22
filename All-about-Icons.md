@@ -1,4 +1,4 @@
-Icons are like Images but B&W and packed in series of bytes.<br>
+Icons are like Images but B&W and packed in series of bytes, in future I will add the compression as well (there's an option in converter and library ident the flag but still not able to decompress).<br>
 To convert an image in Icon, here's the right page:<br>
 https://github.com/sumotoy/TFT_ILI9163C/wiki/Convert-Icons
 <br>To render icons the library uses the GPO engine I've created for fonts that allow background transparency and foreground coloring but also scaling!<br>
