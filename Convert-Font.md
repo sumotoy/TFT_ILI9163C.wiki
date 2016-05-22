@@ -2,6 +2,11 @@ ATTENTION! Fonts are copyrighted!<br>
 Remember to use FREE-LICENSED fonts and do not convert Adobe or whatever that's copyrighted!<br>
 
 ***
+***
+
+**IMPORTANT**: If you see this the icon/image are currently updating so please wait tomorrow when this disappear<br>
+
+***
 
 Version **1.0p7** use an updated font scheme that will be interchageable with all my library so please read this for any future font conversion!<br><br>
 Conversion use **lcd-image-converter** from **Riuson** (thanks a lot man, wonderful work) that have binaries for WIN only. For other OS its needed to build from source code by using GD.<br>
