@@ -1,11 +1,5 @@
 From version 1.0p7 you can use Icon and Image support!<br>
 
-***
-
-**IMPORTANT**: If you see this the icon/image are currently updating so please wait tomorrow when this disappear<br>
-
-***
-
 Images are packed in a file so you can fast load inside your project without going crazy with parameters.<br>
 Images are converted by LCD Image Converter to 16 bit compatible with library<br><br>
 Conversion use **lcd-image-converter** from **Riuson** (thanks a lot man, wonderful work) that have binaries for WIN only. For other OS its needed to build from source code by using GD.<br>
