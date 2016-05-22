@@ -7,67 +7,47 @@ Version **1.0p7** use an updated font scheme that will be interchageable with al
 Conversion use **lcd-image-converter** from **Riuson** (thanks a lot man, wonderful work) that have binaries for WIN only. For other OS its needed to build from source code by using GD.<br>
 Download the last beta here: http://www.riuson.com/lcd-image-converter/download<br>
 
-You will need a template file I provide in the _library utility folder_, **sumotoy_font_2.2.tmpl** , put inside the lcd-image-converter folder.<br>
-Last version beta of lcd-image-converter can import/export presets, I provided a preset inside _utility folder called **sumotoy_font.xml**, you can try import it (options->Conversion... the press Import button) but you still need to select Templates tab and select **sumotoy_font_2.2.tmpl** (and **sumotoy_icon_1.2.tmpl** for future use) in the Font: path (and in the Image: path for the sumotoy_icon_1.2.tmpl), then saveAs preset so it's always available! This should set all the correct settings so you can avoid a lot of passages!<br>
+1) Launch LCD Image Converter<br>
+![step 1](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/comm_prog1.jpg)<br>
 
-![screen 1](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/0.jpg)
+2) Press'New Font' and give a legal name (no spaces or weird char or starting with numbers)<br>
+![step 2](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_prog2.jpg)<br>
 
-Now we start... Launch application, click font<br>
-![screen 2](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/1.jpg)
+3) You get a screen like that, select the font from the list. In the bottom you see the 'range' of the char will be converted, I'm usually use:<br>
+<code>!"#$%&'()*+,-./0123456789:;<=>?\x0040ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~</code><br>
+You can choose the range yourself but BE SURE' you always add a space since it's the char used by library for many calculations, if you not include the font will not loaded!<br>
+Do not use alpha channel or antialiasing, is 'Not Supported'<br>
+You can experiment between Proportional or Monospaced, style and size but remember that big fonts uses a lot of program space!<br>
+![Font sel](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_prog3.jpg)<br>
 
-Give the font a right nime (no spaces, strange chars, do not start with a number, etc.)
-![screen 3](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/2.jpg)
+You should have something similar....<br>
+![the res](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_prog4_correct.jpg)<br>
+<br>Now you can modify/correct glyps as your needs, remember that in real life fonts are 'vectors' but here we are dealing with 'bitmaps' that are much worst in quality!<br>
+4) After your editing I will go to menu 'Font-->Optimize Height...', this will probably save save some precious space.<br>
+![spet 4](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_prog4_optimize.jpg)<br>
 
-Now select a font...
-![screen 4](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/3.jpg)
 
-Select basic latin...
-![screen 5](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/4.jpg)
+5) Now go to 'Options-->Conversion...'<br>
+![step 5](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_prog5.jpg)<br>
 
-Note that you can create your range by erasing the font range and double-click on any glyph on the right table, but **it's really important that you provide ALWAYS a space**, once finished your custom range press the button 'Sort' to get a right order in the array will be created.<br>
+5) Now the 'Conversion Window' let you choose what to do. For convenience it's time to import my **sumotoy_Font.xml** preset, then select it. This should set everithing like the following images but not the path of the conversion template that we do at last, follow me, it's easy!<br>
+![option 1](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_option1.jpg)<br>
+![option 2](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_option2.jpg)<br>
+![option 3](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_option3.jpg)<br>
+![option 4](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_option4.jpg)<br>
+![option 5](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_option5.jpg)<br>
 
-Font will be displayed, check if all font are rendered, if NOT erased from the bottom the chars that are not displayed (it will use resources for nothing)
-![screen 6](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/5.jpg)
-Note that selecting BIG fonts will use a lot of resources! You better choose only the chars you really need if you can!
+Here we choose templates. I provided 3 different templates for Fonts,Icons and Images. The Font one remain common to all presets but the image one has to be changed.<br>
+In brief, drag the 3 templates (sumotoy_icon_1.3.tmpl,sumotoy_font_2.3.tmpl,sumotoy_picture_1.3.tmpl) inside your LCD Image converter folder and choose templates as font:<br>
+![option 6](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_option6.jpg)
+<br>You hould press the 'Save As' button on top and save. This ensure the correct path of templates has been stored together all parameters. In future you should only change preset!<br>
+Now press 'OK' if you get a save prompt, do it.<br>
+![option 7](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_option7.jpg)<br>
 
-Now click OK
-![screen 7](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/6.jpg)
-Before start to modify fonts (in this program you can) you need to set template first...
+6) Now you just need to convert your font. This is very simple, choose 'File-->Convert..' al follow and save your converted font in desktop or directly in the TFT_ILI9163C/_fonts folder.<br>
+![step 6](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_prog6.jpg)<br>
 
-Go to **Options->Conversion**, select **Templates** and select the file **sumotoy_font_2.2.tmpl** as show
-![screen 8](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/7.jpg)
-You should also select from the preset menu '**Monocrome**'
-
-Now go to tab **Prepare** and set as showed...
-![screen 9](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/8.jpg)
-
-Now go to tab **Matrix**, should be like this...
-![screen 10](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/9.jpg)
-
-Tab **Reordering** should be like this...
-![screen 11](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/10.jpg)
-
-Tab **Image**...
-![screen 12](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/11.jpg)
-
-...And Tab **Font**...
-![screen 13](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/12.jpg)
-
-Now **close window**, you will be asked to save. Before this you can also save the preset so it remain stored between any version of the program
-![screen 14](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/13.jpg)
-
-For saving even more data, you can go in **Font->Optimize weight..** menu
-![screen 15](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/14.jpg)
-Scroll the window and check if you can trim up and down some pixel, library render engine has been optimized to detect blank lines but every line occupy space so better avoid.
-
-Finally you can save the new font file in your font directory, **file->Convert**
-![screen 16](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/15.jpg)
-Please NOTE, the first time you setup the program (and choosed the custom template) it's VERY IMPORTANT you first save the font, close the program and reopen font, this because the program doesn't accept the template file immediately but it load during startup!
-
-So to save the font file for future manipulations select **file->Save as...**
-![screen 1](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/16.jpg)
-
-It's look long but remember that you DON'T need all steps for every font! This is just the setup, conversion menu has to be set once only so for successive font you just need open font, trim space and convert!
+7) **IMPORTANT:** Remember to save your font in LCD Image Converter native file for future modifications! If you forget this you will to do again all editings! To do that go to menu 'File-->Save as..' and save in a separate folder you choose.<br>
 
 ## Font Editing
 The program let you easy modify glyphs by simple clicking with mouse, left(add),right(delete), You will notice that some font it's antialiased, well, during conversion the grayscale will gone but it uses the parameter inside conversion dialog (threshold). You can avoid this by editing your font manually since the threshold works only to get rid of grayscale<br>
@@ -101,7 +81,7 @@ Want to see the result?<br>
 *  inverse: yes
 * ------------------------------------------------------------------------------
 * Created by a custom template of LCD-Image-Converter for .s.u.m.o.t.o.y.
-* Font template version: 2.2
+* Font template version: 2.3
 * Note: Font height should be fixed and all glyps must have the same height!
 * ------------------------------------------------------------------------------
 *******************************************************************************/
@@ -109,7 +89,7 @@ Want to see the result?<br>
 #if !defined(SUMO_FNT_LIB_defaultFont)
 #define SUMO_FNT_LIB_defaultFont
 
-#include "../_includes/sumotoy_FontDescription.h"
+#include <stdlib.h>
 
 static const _smCharType image_data_defaultFont_0x20[3]
 #if defined(_FORCE_PROGMEM__) 
