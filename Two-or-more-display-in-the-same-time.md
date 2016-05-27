@@ -1,5 +1,5 @@
-**Version 1.0p7** introduces multiple instances so it's possible use 2 or more display by just adding one cpu pin.
-You should share any pin except _CS that should have a 10K resistor for pullup_ line, connected between 3V3 and CS pin, this ensure that each display will init correct without interferences.<br>
+**Version 1.0p7** introduces multiple instances so it's possible use 2 or more display by just adding one cpu pin on Teensy 3.x, but other CPU needs DC separate!
+You should share SCLK and MOSI pin except _CS that should have a 10K resistor for pullup_ line, connected between 3V3 and CS pin, this ensure that each display will init correct without interferences.<br>
 You can use different display type in the same time!<br>
 To proceed, library has a setting inside _settings/TFT_ILI9163C_settings.h.
 You should comment out:<br><code>#define TFT_ILI9163C_INSTANCES</code>.<br>
@@ -7,7 +7,7 @@ In this way the library will not load single display files but load TFT_ILI9163C
 <code>TFT_ILI9163C(display type, cs pin, dc pin, reset pin)</code>, where:
 * **Display Type:** _REDPCB_NEW_(yellow pin, red pcb), _REDPCB_OLD_(black pin, red pcb, _BLACKPCB_OLD_
 * **CS pin:** should be unique to each display
-* **DC pin:** should be shared with all display
+* **DC pin:** should be shared with all display in Teensy 3,3.1 and 3.2, The other CPU must have separate pin!
 * **Reset pin:** Normally not needed, you can avoid it but pullup reset pin on display at 3v3 with 10K resistor
 
 An example with 2 display (different types):
@@ -21,10 +21,16 @@ An example with 2 display (different types):
 
 #define __CS1   10
 #define __CS2   15
-#define __DC	9 //should be common for 2 display
+#if defined(__MK20DX128__) || defined(__MK20DX256__)
+#define __DC1	9 //should be common for 2 display
+#define __DC2	9 //should be common for 2 display
+#else
+#define __DC1	9 
+#define __DC2	6 
+#endif
 
-TFT_ILI9163C tft1 = TFT_ILI9163C(REDPCB_NEW,__CS1, __DC);
-TFT_ILI9163C tft2 = TFT_ILI9163C(REDPCB_OLD, __CS2, __DC);
+TFT_ILI9163C tft1 = TFT_ILI9163C(REDPCB_NEW, __CS1, __DC1);
+TFT_ILI9163C tft2 = TFT_ILI9163C(REDPCB_OLD, __CS2, __DC1);
 
 
 void setup() {
@@ -48,9 +54,16 @@ You can do the same thing in much modern way:
 
 #define __CS1 	10
 #define __CS2 	15
-#define __DC 	9 //share between all display
+#if defined(__MK20DX128__) || defined(__MK20DX256__)
+#define __DC1 	9 //share between all display
+#define __DC2 	9 //share between all display
+#else
+#define __DC1 	9 
+#define __DC2 	6 
+#endif
 
-TFT_ILI9163C tft[2] = { TFT_ILI9163C(REDPCB_NEW, __CS1, __DC) ,TFT_ILI9163C(REDPCB_OLD, __CS2, __DC) };
+
+TFT_ILI9163C tft[2] = { TFT_ILI9163C(REDPCB_NEW, __CS1, __DC1) ,TFT_ILI9163C(REDPCB_OLD, __CS2, __DC2) };
 //using an array contain instances it's good when you want save code!
 
 void setup()
