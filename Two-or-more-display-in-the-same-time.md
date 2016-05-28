@@ -1,6 +1,13 @@
 **Version 1.0p7** introduces multiple instances so it's possible use 2 or more display by just adding one cpu pin on Teensy 3.x, but other CPU needs DC separate!
-You should share SCLK and MOSI pin except _CS that should have a 10K resistor for pullup_ line, connected between 3V3 and CS pin, this ensure that each display will init correct without interferences.<br>
-You can use different display type in the same time!<br>
+
+**connections...**<br>
+If you have a Teensy 3.x you are luky, you can share the DC pin so any additional display needs only one pin more (CS), but Teensy cannot use any pin for CS so take care to choose the CS compatible ones!<br>
+Other CPU needs all separate, you can get rid of Reset pin, connect all reset to a resistor (4k7 to 10K at 3V3), share MOSI and SCLK between display's, then choose 2 pins (DC and CS) for any display. You need to pullup every CS with a resistor (10K to 3v3), this is important, a good practice but in a multidisplay confuguration a must have!<br>
+
+**use different display type per instance?**<br>
+Sure yes, library correct offset and perform a rotation correction as well, can even perform color correction, as result even different display type!<br>
+
+**settings and library, how to use**<br>
 To proceed, library has a setting inside _settings/TFT_ILI9163C_settings.h.
 You should comment out:<br><code>#define TFT_ILI9163C_INSTANCES</code>.<br>
 In this way the library will not load single display files but load TFT_ILI9163C_ALL.h that contain multiple settings in the same time so the library instance changed into:<br>
