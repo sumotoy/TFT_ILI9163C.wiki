@@ -1,6 +1,25 @@
-**Double setup - Arduino NANO , ILI9163C (yellow pin), ILI9163C (black pin)**
+**Double setup - Arduino NANO , ILI9163C (yellow pin), ILI9163C (black pin)**<br>
+For this setup I had to use an HCF4050 as level converter and following pin used:<br>
+
+<table>
+<tr><td>Display side</td><td>NANO pin (or different)</td></tr>
+<tr><td>CS1</td><td>10 (trough HCF4050)</td></tr>
+<tr><td>A0(1)</td><td>9 (trough HCF4050)</td></tr>
+<tr><td>CS2</td><td>6 (trough HCF4050)</td></tr>
+<tr><td>A0(2)</td><td>8 (trough HCF4050)</td></tr>
+<tr><td>rst1</td><td>10K to +3v3</td></tr>
+<tr><td>rst2</td><td>10K to +3v3</td></tr>
+<tr><td>sck1</td><td>13 (sclk) (trough HCF4050)</td></tr>
+<tr><td>sck2</td><td>13 (sclk) (trough HCF4050)</td></tr>
+<tr><td>sda1</td><td>11 (mosi) (trough HCF4050)</td></tr>
+<tr><td>sda2</td><td>11 (mosi) (trough HCF4050)</td></tr>
+<tr><td>led (1 & 2)</td><td>100R to +5V</td></tr>
+<tr><td>gnd</td><td>gnd</td></tr>
+<tr><td>vcc</td><td>+5V</td></tr>
+</table>
 
 ![nano front](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/arduino_double1.jpg)<br>
+Paerdon the horrible and messy soldering, it was quickly assembled only for tests!<br>
 ![nano rear](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/arduino_double2.jpg)<br>
 **benchmark_version2.ino**
 <table>
