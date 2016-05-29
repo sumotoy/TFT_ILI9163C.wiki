@@ -13,5 +13,6 @@ I got some users claim to power from an arduino at 3V3 but driving it directly, 
 **How to convert logic levels from Arduino UNO to ILI?**<br>
 Stay away from ebay mosfet logic converter or specialized chip like the texas one or (worst!) resistor divisor, zener and so on, ILI9163C works at very high speed and those solution produced very poor waveform (if you have nothing else in your lab you can use with UNO since has very low speed SPI)<br>
 A decent solution is **HFC4050** or similar, powered at 3v3 between UNO (or similar) and ILI9163C!<br>
+See an example that use multi instance in arduino nano https://github.com/sumotoy/TFT_ILI9163C/wiki/Proof-of-concept <br>
 
 Schematics come soon...<br>
