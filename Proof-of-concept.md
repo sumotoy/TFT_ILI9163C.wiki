@@ -1,4 +1,4 @@
-**Double setup - Arduino NANO , ILI9163C (yellow pin), ILI9163C (black pin)**<br>
+**Multi Instance mode - Arduino NANO , ILI9163C (yellow pin), ILI9163C (black pin)**<br>
 For this setup I had to use an HCF4050 as level converter and following pin used:<br>
 
 <table>
