@@ -40,3 +40,6 @@ Paerdon the horrible and messy soldering, it was quickly assembled only for test
 <tr><td>Triangles(F)</td><td>284252</td><td>284240</td></tr>
 <tr><td>Triangles</td><td>331976</td><td>331904</td></tr>
 </table>
+
+***
+
