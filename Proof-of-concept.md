@@ -1,0 +1,1 @@
+**Double setup - Arduino NANO , ILI9163C (yellow pin), ILI9163C (black pin)**
