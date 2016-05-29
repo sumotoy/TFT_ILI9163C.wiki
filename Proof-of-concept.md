@@ -5,6 +5,7 @@
 **benchmark_version2.ino**
 <table>
 <tr><td colspan="3"><b>1.0p7 - Arduino NANO, double display</b></td></tr>
+<tr><td colspan="3">Code size optimization: <b>ON</b></td></tr>
 <tr><td><b>Test</b></td><td>Yellow Pin (microSecs)</td><td>Black Pin (microSecs)</td></tr>
 <tr><td>Screen(F)</td><td>46396</td><td>46388</td></tr>
 <tr><td>Screen2(F)</td><td>60992</td><td>60996</td></tr>
