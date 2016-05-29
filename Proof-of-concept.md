@@ -21,6 +21,8 @@ For this setup I had to use an HCF4050 as level converter and following pin used
 ![nano front](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/arduino_double1.jpg)<br>
 Paerdon the horrible and messy soldering, it was quickly assembled only for tests!<br>
 ![nano rear](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/arduino_double2.jpg)<br>
+[![nano test](http://img.youtube.com/vi/02OgiAIzbkQ/0.jpg)](http://www.youtube.com/watch?v=02OgiAIzbkQ "nano setup")
+{click over image for video}<br>
 **benchmark_version2.ino**
 <table>
 <tr><td colspan="3"><b>1.0p7 - Arduino NANO, double display</b></td></tr>
