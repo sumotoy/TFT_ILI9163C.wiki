@@ -1,3 +1,6 @@
+This page shows testings with different MCU's and display's with settings, pin explained and benchmark results.<br>
+If your set do not work, please double check connections, bla, bla. I will not accept studip questions as "I've tested your library and do not work...", I normally testing in all conditions and combinations, sometime something is missed but here I can proof that concepts works!<br>
+
 **Multi Instance mode - Arduino NANO , ILI9163C (yellow pin), ILI9163C (black pin)**<br>
 For this setup I had to use an HCF4050 as level converter and following pin used:<br>
 
@@ -44,6 +47,7 @@ Paerdon the horrible and messy soldering, it was quickly assembled only for test
 ***
 
 **Multi Instance mode - ESP8266 (NodeMCU 0.9) , ILI9163C (yellow pin), ILI9163C (black pin)**<br>
+I've got also several boards NodeMCU 1.0 that uses ESP826612E, one of this board has a very weak SCLK output and not working with double display because the signal was so weak that display not working. Generally I have noticed that ESP8266 SCLK is weak, about 1.8 to 2.6V pp, much lower than MOSI and CS or GPIO.<br>
 
 <table>
 <tr><td>Display side</td><td>ESP8266(NodeMCU 0.9) pin</td></tr>
