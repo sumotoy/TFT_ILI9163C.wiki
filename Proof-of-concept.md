@@ -43,3 +43,41 @@ Paerdon the horrible and messy soldering, it was quickly assembled only for test
 
 ***
 
+**Multi Instance mode - ESP8266 (NodeMCU 0.9) , ILI9163C (yellow pin), ILI9163C (black pin)**<br>
+
+<table>
+<tr><td>Display side</td><td>ESP8266(NodeMCU 0.9) pin</td></tr>
+<tr><td>CS1</td><td>16</td></tr>
+<tr><td>A0(1)</td><td>5</td></tr>
+<tr><td>CS2</td><td>4</td></tr>
+<tr><td>A0(2)</td><td>0</td></tr>
+<tr><td>rst1</td><td>10K to +3v3</td></tr>
+<tr><td>rst2</td><td>10K to +3v3</td></tr>
+<tr><td>sck1</td><td>D5 (sclk)</td></tr>
+<tr><td>sck2</td><td>D5 (sclk)</td></tr>
+<tr><td>sda1</td><td>D7 (mosi)</td></tr>
+<tr><td>sda2</td><td>D7 (mosi)</td></tr>
+<tr><td>led (1 & 2)</td><td>100R to +5V</td></tr>
+<tr><td>gnd</td><td>gnd</td></tr>
+<tr><td>vcc</td><td>+5V</td></tr>
+</table>
+
+![ESP8266 front](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/ESP8266Double.jpg)<br>
+[![nano test](http://img.youtube.com/vi/HrIUo7IxyB4/0.jpg)](http://www.youtube.com/watch?v=HrIUo7IxyB4 "ESP8266 setup")
+{click over image for video}<br>
+**ESP8266/multiple_bench.ino**
+<table>
+<tr><td colspan="3"><b>1.0p7 - Esp8266, double display</b></td></tr>
+<tr><td><b>Test</b></td><td>Yellow Pin (microSecs)</td><td>Black Pin (microSecs)</td></tr>
+<tr><td>Screen(F)</td><td>35254</td><td>35244</td></tr>
+<tr><td>Screen2(F)</td><td>35919</td><td>35881</td></tr>
+<tr><td>Text</td><td>8746</td><td>8633</td></tr>
+<tr><td>Lines</td><td>304034</td><td>303789</td></tr>
+<tr><td>Lines2</td><td>17518</td><td>17447</td></tr>
+<tr><td>Rectangles</td><td>23112</td><td>23067</td></tr>
+<tr><td>Rectangles(F)</td><td>414652</td><td>414614</td></tr>
+<tr><td>Circles(F)</td><td>488612</td><td>488481</td></tr>
+<tr><td>Circles</td><td>542425</td><td>542192</td></tr>
+<tr><td>Triangles(F)</td><td>117735</td><td>117674</td></tr>
+<tr><td>Triangles</td><td>146612</td><td>146429</td></tr>
+</table>
