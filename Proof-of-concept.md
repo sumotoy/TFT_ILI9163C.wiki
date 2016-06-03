@@ -1,5 +1,5 @@
 This page shows testings with different MCU's and display's with settings, pin explained and benchmark results.<br>
-If your set do not work, please double check connections, bla, bla. I will not accept studip questions as "I've tested your library and do not work...", I normally testing in all conditions and combinations, sometime something is missed but here I can proof that concepts works!<br>
+If your set do not work, please double check connections, bla, bla. I will not accept stupid questions like _I've tested your library and do not work..._, I normally testing in all conditions and combinations, sometime something is missed but here's the proof that concepts works!<br>
 
 **Multi Instance mode - Arduino NANO , ILI9163C (yellow pin), ILI9163C (black pin)**<br>
 For this setup I had to use an HCF4050 as level converter and following pin used:<br>
