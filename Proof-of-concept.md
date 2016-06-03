@@ -72,6 +72,7 @@ I've got also several boards NodeMCU 1.0 that uses ESP826612E, one of this board
 **ESP8266/multiple_bench.ino**
 <table>
 <tr><td colspan="3"><b>1.0p7 - Esp8266, double display</b></td></tr>
+<tr><td colspan="3">Note: CPU Frequency = 160Mhz</td></tr>
 <tr><td><b>Test</b></td><td>Yellow Pin (microSecs)</td><td>Black Pin (microSecs)</td></tr>
 <tr><td>Screen(F)</td><td>35254</td><td>35244</td></tr>
 <tr><td>Screen2(F)</td><td>35919</td><td>35881</td></tr>
