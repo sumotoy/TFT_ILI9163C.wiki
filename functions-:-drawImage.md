@@ -7,10 +7,14 @@ To use an image in you sketch you first need to include it:<br>
 Then simply use this command:<b>
 <code>tft.drawImage(0, 0, &machine);</code><br>
 
+**The drawImage command:**<br>
+
 ***
 
-**The drawImage command:**<br>
-<code>drawImage(pos X, pos Y, &Image, SPECIAL, background threshold);</code><br>
+<code>drawImage(pos X, pos Y, &Image, SPECIAL, background threshold);</code>
+
+***
+
 where:<br>
 * pos X: where to start draw the image in X axis (image width + pos X must less that screen width)
 * pos Y: where to start draw the image in Y axis (image height + pos Y must less that screen height)
