@@ -1,4 +1,3 @@
-**CAUTION: This will be activated in 1.0p7.9, current library doesn't handle this.**<br>
 
 ***
 <code>setCursor(x,y,[optional]);//position text cursor on screen</code> 
