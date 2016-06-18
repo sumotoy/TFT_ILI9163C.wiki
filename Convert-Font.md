@@ -38,7 +38,7 @@ You should have something similar....<br>
 ![option 5](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_option5.jpg)<br>
 
 Here we choose templates. I provided 3 different templates for Fonts,Icons and Images. The Font one remain common to all presets but the image one has to be changed.<br>
-In brief, drag the 3 templates (sumotoy_icon_1.3.tmpl,sumotoy_font_2.3.tmpl,sumotoy_picture_1.3.tmpl) inside your LCD Image converter folder and choose templates as font:<br>
+In brief, drag the 3 templates (sumotoy_icon_1.3.tmpl,sumotoy_font_2.4.tmpl,sumotoy_picture_1.3.tmpl) inside your LCD Image converter folder and choose templates as font:<br>
 ![option 6](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_option6.jpg)
 <br>You hould press the 'Save As' button on top and save. This ensure the correct path of templates has been stored together all parameters. In future you should only change preset!<br>
 Now press 'OK' if you get a save prompt, do it.<br>
