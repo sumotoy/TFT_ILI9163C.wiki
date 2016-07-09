@@ -10,6 +10,7 @@ I have collected the following displays:
 *  - 1.44' BLACK PCB
 *  - 1.44' BLUE PCB
 *  - 1.44' RED PCB V2.1 (it use ST7735! https://github.com/sumotoy/TFT_ST7735/tree/1.0p1)
+*  - 1.44' RED PCB V1.1 alt (an user repoted a version that uses ST7735! try this library https://github.com/sumotoy/TFT_ST7735/tree/1.0p1)
 
 **Caution! Some fakes found**<br>
 It's crazy but true! I got a couple of supercheap display (around 1 dollar) that are 99% clone of the ILI9163C, this chip it's builded in the flexy-pcb of the display itself so it's almost impossible identify it but it respond correctly to almost all commands (apart some init one that seems ignored). Apart that it looks functional and it simply works but partial mode is not useable<br>
