@@ -14,6 +14,6 @@ Here's the decoded pin map for Adafruit (btw not tested) accordly schematics:<br
  - SCL->GPIO14(SCLK)<br>
 For next, use any unshared,unpulled(up/down) pin
  - A0->GPIO4
- - CS->GPIO16 (I know, this is shared, but on NodeMCU works...) or GPIO5<br><br>
+ - CS->GPIO2 or GPIO5. UPDATE MAY 2016: Do NOT use GPIO16, dunno why but it stop to work!<br><br>
 
 
